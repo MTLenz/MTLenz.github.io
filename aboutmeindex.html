@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M - About Me</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/aboutmestyles.css" />
+</head>
+<body>
+  <div class="container-fluid p-0 m-0">
+    <!-- Top Container -->
+    <div class="card bg-teal top-container border-0 rounded-0">
+      <!-- Centered M and About Me -->
+      <div class="top-text-center">
+        <h1 class="display-1 fw-bold text-white mb-1">M  V   T   L</h1>
+        <h4 class="text-enlarged text-white mt-0">About Me</h4>
+      </div>
+
+      <!-- Nav positioned to bottom-right -->
+      <div class="nav-bottom-right">
+        <nav class="nav">
+          <a class="nav-link text-white" href="index.html">Home</a>
+          <a class="nav-link text-white active" href="aboutmeindex.html">About Me</a>
+          <a class="nav-link text-white" href="p1index.html">Project One</a>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Top Image -->
+    <div class="img-hover-container">
+      <img src="images/gradnflowers Large.png" alt="Self portrait" class="img-fluid front-image-top">
+    </div>
+
+    <!-- Caption Text Under Image -->
+    <figcaption class="text-center enlarged-text">"Life is a playground, you just have to find what you like to play with"</figcaption>
+
+    <!-- Bottom Content -->
+    <div class="row g-4 justify-content-center px-3 py-5">
+      <div class="col-md-6">
+        <div class="card bg-teal p-4 rounded">
+          <h3 class="text-white">My Experience</h3>
+          <p class="text-white">I am a recent graduate from California State University East Bay. I was drawn to data analysis because I am a very analytical person. That is why I pursued my degree in Statistics and Data Science. I think it is fascinating how much insight one can gain from conducting research and coming up with effective solutions. While I was in school, I quickly realized that data analysis is more than just understanding what the numbers are telling you. It is also about looking at the context, seeing the whole picture, and considering all contributing factors. I came to understand that analyzing data also requires understanding communities and individuals. Especially when you are creating a product for an audience, it is important to make sure everyone is accounted for in that audience. This realization led me to pursue a minor in Ethnic Studies, because I believed that understanding people more deeply would help me interpret data more meaningfully.</p>
+          <div class="img-hover-container">
+            <img src="images/plutowcapcorestairs.jpeg" class="img-fluid rounded hover-zoom" alt="Experience Image">
+          </div>
+          <h3 class="mt-3 text-white">Unorthodoxed</h3>
+          <p class="text-white">Trusting myself is what allowed to me to pursue my interests. Many people questioned the shift in my interest from data to art. They believed it was a shift, while I knew it was all part of the bigger picture. </p>
+          <h4 class="text-white">My Compass</h4>
+          <p class="text-white">My curiosity along with my passion for learning and helping others has guided much of my journey.</p>
+          <div class="img-hover-container mb-3">
+            <img src="images/pinkumbrella.jpeg" class="img-fluid rounded hover-zoom" alt="Pink Umbrella">
+          </div>
+          <div class="img-hover-container">
+            <img src="images/lovepic.jpeg" class="img-fluid rounded hover-zoom" alt="Love Pic">
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="card bg-teal p-4 rounded">
+          <h3 class="text-white">A New Chapter</h3>
+          <div class="img-hover-container mb-3">
+            <img src="images/momadoor.jpeg" class="img-fluid rounded hover-zoom" alt="MoMA Door">
+          </div>
+          <h3 class="text-white">For the Love of Art</h3>
+          <p class="text-white">I encountered interaction design and interactive art before fully understanding its
+            concept. As a teenager, I created my website just for fun. As an adult, I have developed
+            data visualizations through interactive dashboards. Following my interests in art and
+            technology, I have been fortunate to experience many interactive art installations, some
+            in New York, D.C., and LA. One of the most memorable events was my experience at a
+            Coldplay concert at the Rose Bowl stadium in Pasadena, an outdoor venue. I still get
+            goosebumps when I recall that experience. What made it unforgettable was the use of
+            Xylobands, plastic bracelets with LED lights that could be wirelessly controlled to sync
+            with music or other cues. The interactive art
+            aspect of this concert is what made it stand out for me, as I interacted with the music,
+            the lights, and the people around me all at once. It felt like a collective artistic effort
+            involving both the audience and the artists themselves. From that, I learned the magical
+            capability of interactive art as well as the importance of the human experience.</p>
+          <h3 class="text-white">UX Research</h3>
+          <p class="text-white">My personal experience has also shaped the way I view data and accessibility. As a Latina woman in STEM during my undergraduate studies, I often was not part of the “target audience”. I also have ADHD and have used the Accessibility Services throughout most of my time at CSUEB. Their support helped me succeed, and it reinforced the importance of designing solutions that are inclusive. These experiences taught me that data is powerful, and I want to use my skills for good. By “good,” I mean helping others, particularly those who face barriers or have limited access to resources. </p>
+          <div class="img-hover-container mb-3">
+            <img src="images/faces.jpeg" class="img-fluid rounded hover-zoom" alt="Faces Image under UX Research">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Card -->
+    <div class="row justify-content-end px-3 mt-custom-tight">
+      <div class="col-md-6 col-lg-5">
+        <div class="card bg-teal p-4 rounded">
+          <h3 class="text-white">Contact Me</h3>
+          <p class="text-white">Have a question or want to work together? Send me a message!</p>
+
+          <form id="contact-form">
+            <div class="mb-3">
+              <label for="name" class="form-label text-white">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your name" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label text-white">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Your email" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label text-white">Message</label>
+              <textarea class="form-control" id="message" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-light">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS (Optional: Add contact.js separately) -->
+  <script src="contact.js"></script>
+</body>
+</html>

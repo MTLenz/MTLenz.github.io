@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mishelle Taborga - Home</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Almendra+Display&family=Emilys+Candy&family=Poiret+One&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/p1styles.css" />
+
+  <!-- Letter spacing for readability -->
+  <style>
+    body {
+      letter-spacing: 0.5px; /* Global light letter spacing */
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      letter-spacing: 1px; /* Slightly more space for headings */
+    }
+
+    .card-text {
+      letter-spacing: 0.6px; /* Extra readability for paragraphs */
+    }
+
+    .navbar-brand,
+    .nav-link {
+      letter-spacing: 1px;
+    }
+
+    /* CSS to expand image */
+    .expanded-image {
+      width: 100%;
+      height: auto;
+      max-height: 80vh; /* Prevents image from being too large vertically */
+    }
+
+    /* Ensuring the image stays responsive */
+    .img-hover-container {
+      max-width: 100%;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Adding a little margin for smaller devices */
+    @media (max-width: 768px) {
+      .expanded-image {
+        max-height: 60vh; /* Reduce image size on smaller devices */
+      }
+    }
+  </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-teal border-bottom border-khaki py-4">
+      <div class="container">
+        <a class="navbar-brand text-black fw-bold" href="#">Mishelle Taborga</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+  <li class="nav-item">
+    <a class="nav-link text-black fw-bold active" href="index.html">
+      Home
+    </a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link text-black fw-bold" href="aboutmeindex.html">
+      About Me
+    </a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link text-black fw-bold" href="p1index.html">
+      Project One
+    </a>
+  </li>
+
+  <li class="nav-item">
+    <a class="nav-link text-black fw-bold" href="p2index.html">
+      Hidden Curriculum
+    </a>
+  </li>
+</ul>
+            <li class="nav-item">
+              <a class="nav-link text-black fw-bold active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-black fw-bold" href="aboutmeindex.html">About Me</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-black fw-bold" href="p1index.html">Project One</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  
+  <!-- MAIN SECTION -->
+<main class="container-fluid px-0 text-center">
+
+    <!-- Heading -->
+    <h2 class="display-4 fw-bold text-khaki section-spacing">Live by Design</h2>
+  
+    <!-- Hello Card -->
+    <div class="d-flex justify-content-center section-spacing">
+      <div class="card text-black bg-teal border-khaki wide-card">
+        <div class="card-body">
+          <h3 class="card-title"></h3>
+          <p class="card-text">
+            Hey there, my name is Mishelle. I am a statistician with a creative outlook for visualization.
+            I am passionate about creating exceptional projects that are informative and easy to comprehend.
+            I invite you to explore my world of art, data, and design. Where creativity meets intention.
+          </p>
+        </div>
+      </div>
+    </div>
+  
+   <!-- Fullscreen Expanding Image with Caption -->
+<div class="img-hover-container">
+    <img 
+      src="images/momahexroom.jpeg" 
+      alt="San Francisco MOMA 2025" 
+      class="expanded-image"
+    >
+    <figcaption class="text-center">San Francisco MOMA 2025</figcaption>
+  </div>
+  
+  
+  </main>
+  
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>  
+</html>

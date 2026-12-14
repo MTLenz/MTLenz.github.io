@@ -1,0 +1,216 @@
+/* Base Colors */
+.bg-teal {
+    background-color: rgba(53, 110, 110, 0.7) !important;
+  }
+  
+  .text-khaki {
+    color: #6e6640 !important;
+  }
+  
+  .border-khaki {
+    border-color: #6e6640 !important;
+  }
+  
+  .text-black {
+    color: #111 !important;
+  }
+  
+  body {
+    background-color: #f3f3f0;
+    font-family: 'Poiret One', sans-serif;
+    color: #111;
+    letter-spacing: 0.5px;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    letter-spacing: 1px;
+  }
+  
+  .card-text {
+    letter-spacing: 0.6px;
+  }
+  
+  .navbar-brand,
+  .nav-link {
+    letter-spacing: 1px;
+  }
+  
+  /* Fullscreen Image Container */
+  .img-hover-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  /* Fullscreen Image */
+  .expanded-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  
+  /* Zoom on hover */
+  .img-hover-container:hover .expanded-image {
+    transform: scale(1.1);
+  }
+  
+  /* Hidden caption */
+  .img-hover-container figcaption {
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #111;
+    margin-top: 0.5rem;
+    position: relative;
+  }
+  
+  /* Show caption on hover */
+  .img-hover-container:hover figcaption {
+    opacity: 1;
+  }
+  
+  /* Responsive image height */
+  @media (max-width: 768px) {
+    .img-hover-container {
+      height: 70vh;
+    }
+  
+    .img-hover-container figcaption {
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .img-hover-container {
+      height: 60vh;
+    }
+  
+    .img-hover-container figcaption {
+      font-size: 0.9rem;
+    }
+  }
+  
+  /* Paragraph Style */
+  p {
+    font-weight: 500;
+    color: #000000;
+    font-family: 'Poiret One', sans-serif;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .card-text:hover {
+    color: #ffffff !important;
+  }
+  
+  .section-spacing {
+    margin-bottom: 2.2rem;
+  }
+  
+  /* Hello Card Styling */
+  .card.wide-card {
+    max-width: 580px;
+    transition: transform 0.4s ease-in-out;
+    background-color: rgba(53, 110, 110, 0.6) !important;
+  }
+  
+  .card.wide-card:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Navbar styling */
+  .nav-link {
+    color: #111 !important;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .nav-link:hover {
+    color: #ffffff !important;
+  }
+  
+  /* Live by Design heading */
+  /* h2.display-4 {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #6e6640 !important;
+  } */
+   /* Increase size for "Live by Design" heading */
+h2.display-4 {
+    font-size: 4rem; /* Increase the font size */
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #6e6640 !important;
+    margin-top: 3rem; /* Optional: Maintain extra space above */
+  }
+  
+  /* Add top spacing above "Live by Design" */
+main .display-4 {
+    margin-top: 3rem; /* Increase space above heading */
+  }
+  
+  /* Image container - unchanged structure but removed caption hover effect */
+  .img-hover-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    margin-bottom: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+  
+  /* Fullscreen image */
+  .expanded-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  
+  .img-hover-container:hover .expanded-image {
+    transform: scale(1.1);
+  }
+  
+  /* Caption is now always visible */
+  .img-hover-container figcaption {
+    opacity: 1; /* Always visible */
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #111;
+    margin-top: 0.5rem;
+    position: relative;
+    transition: none;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .img-hover-container {
+      height: 70vh;
+    }
+  
+    .img-hover-container figcaption {
+      font-size: 1rem;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .img-hover-container {
+      height: 60vh;
+    }
+  
+    .img-hover-container figcaption {
+      font-size: 0.9rem;
+    }
+  }
+  

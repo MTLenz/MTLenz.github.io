@@ -1,0 +1,197 @@
+/* Colors */
+.bg-teal {
+    background-color: rgba(53, 110, 110, 0.7) !important;
+  }
+  
+  .text-black {
+    color: #111 !important;
+  }
+  
+  .text-white {
+    color: #fff !important;
+  }
+  
+  body {
+    background-color: #f3f3f0;
+    font-family: 'Poiret One', sans-serif;
+    color: #111;
+    margin: 0;
+  }
+  
+  /* Top Container Layout */
+  .top-container {
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 190px;
+  }
+  
+  /* Centered Text */
+  .top-text-center {
+    text-align: center;
+  }
+  
+  /* Reduce spacing between "M" and "About Me" */
+  h1.display-1 {
+    margin-bottom: 0.3rem;
+  }
+  
+  h4.text-enlarged {
+    margin-top: 0;
+    font-size: 1.8rem;
+
+  
+  }
+  p.text-white{
+
+    font-size: 1.07rem; /* Adjust this value for desired size */
+    font-weight: 500;
+    color: #161515; /* Ensures it's the desired text color */
+    margin-top: 0rem; /* Adds some space between the image and the caption */
+    margin-bottom: 1rem;
+    line-height: 1.5; /* Slightly adjust line height for readability */
+    letter-spacing: 1.1px; /* Adjust letter spacing here */
+  
+  
+  }
+  
+  /* Nav to right side of container */
+  .nav-bottom-right {
+    position: absolute;
+    right: 30px;
+    bottom: 20px;
+  }
+  
+  /* Navbar Links */
+  .nav-link {
+    color: #fff !important;
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .nav-link:hover {
+    color: #ddd !important;
+  }
+  
+  /* Top Image Styling */
+  .front-image-top {
+    width: 100%;
+    max-height: 1550px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    margin: 0;
+  }
+  
+  /* Text under Image */
+  .enlarged-text {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #111;
+    margin-top: 2rem;
+  }
+  
+  /* Cards */
+  .card {
+    border-radius: 12px;
+    border: none;
+  }
+  
+  .card.bg-teal {
+    background-color: rgba(53, 110, 110, 0.7) !important;
+    padding: 20px;
+    margin-bottom: 0rem;
+  }
+  
+  /* Image Hover */
+  .img-hover-container {
+    overflow: hidden;
+  }
+  
+  .img-hover-container img {
+    transition: transform 0.4s ease;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+  
+  .img-hover-container img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Responsive Styling */
+  @media (max-width: 768px) {
+    .top-container {
+      flex-direction: column;
+      text-align: center;
+      min-height: auto;
+    }
+  
+    .nav-bottom-right {
+      position: static;
+      margin-top: 1rem;
+      text-align: center;
+    }
+  
+    .nav {
+      justify-content: center;
+    }
+  }
+  
+  
+  /* Ensure the caption is centered properly */
+  .img-hover-container {
+    text-align: center;
+  }
+  /* Increase letter spacing for text under subheadings */
+.enlarged-text {
+    font-size: 2.5rem; /* Adjust this value for desired size */
+    font-weight: 400;
+    color: #161515; /* Ensures it's the desired text color */
+    margin-top: 3rem; /* Adds some space between the image and the caption */
+    margin-bottom: 1rem;
+    line-height: 1.4; /* Slightly adjust line height for readability */
+    letter-spacing: 1px; /* Adjust letter spacing here */
+  }
+  /* Contact Form */
+form {
+    margin-top: 20px;
+  }
+  
+  form .form-label {
+    font-size: 1rem;
+  }
+  
+  form .form-control {
+    border-radius: 8px;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+  }
+  
+  form .form-control:focus {
+    border-color: #4CAF50; /* Change to a color that matches your theme */
+  }
+  
+  form button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    font-size: 1.2rem;
+    background-color: #fff;
+    color: #161515;
+    border-radius: 8px;
+    border: none;
+  }
+  
+  form button:hover {
+    background-color: #f4f4f4;
+  }
+  .mt-custom-tight {
+    margin-top: -22rem;
+    margin-right: 4rem;
+  }
+  
+  
